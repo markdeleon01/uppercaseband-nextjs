@@ -18,7 +18,13 @@ This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next
 
 ## Getting Started
 
-First, run the development server:
+First, start the API backend:
+
+```bash
+npm run api
+```
+
+In another terminal, run the development server:
 
 ```bash
 npm run dev
@@ -29,6 +35,8 @@ pnpm dev
 # or
 bun dev
 ```
+
+The app proxies `/api/*` requests to `http://localhost:3001` by default. Set `API_URL` to your API server's base URL when using a different backend.
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
